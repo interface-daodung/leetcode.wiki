@@ -1,4 +1,4 @@
-# Cài đặt và chạy {#cai-dat-va-chay}
+# Cài đặt và chạy
 
 ## Yêu cầu
 

@@ -1,4 +1,4 @@
-# JavaScript Docs {#javascript-docs}
+# JavaScript Docs
 
 ## Tổng quan
 

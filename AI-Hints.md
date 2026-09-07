@@ -1,4 +1,4 @@
-# AI Hints {#ai-hints}
+# AI Hints
 
 ## Tổng quan
 

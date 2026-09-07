@@ -1,4 +1,4 @@
-# Kiến trúc tổng quan {#kien-truc-tong-quan}
+# Kiến trúc tổng quan
 
 ## Monorepo Structure
 

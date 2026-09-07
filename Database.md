@@ -1,4 +1,4 @@
-# Database {#database}
+# Database
 
 ## Tổng quan
 

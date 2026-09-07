@@ -1,4 +1,4 @@
-# Web Frontend {#web-frontend}
+# Web Frontend
 
 ## Tổng quan
 

@@ -1,4 +1,4 @@
-# Technical Decisions {#technical-decisions}
+# Technical Decisions
 
 > Các quyết định kỹ thuật quan trọng và lý do. Xem chi tiết trong `AI/context/decisions.md`.
 

@@ -1,4 +1,4 @@
-# Extension {#extension}
+# Extension
 
 ## Tổng quan
 

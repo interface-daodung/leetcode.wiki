@@ -1,4 +1,4 @@
-# Layout {#layout}
+# Layout
 
 ## Tổng quan
 

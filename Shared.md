@@ -1,4 +1,4 @@
-# Shared {#shared}
+# Shared
 
 ## Tổng quan
 

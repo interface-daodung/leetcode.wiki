@@ -1,4 +1,4 @@
-# Development Guide {#development-guide}
+# Development Guide
 
 ## Git Workflow (Tự chủ cục bộ)
 

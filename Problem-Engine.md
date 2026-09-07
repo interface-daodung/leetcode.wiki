@@ -1,4 +1,4 @@
-# Problem Engine {#problem-engine}
+# Problem Engine
 
 ## Tổng quan
 

@@ -1,4 +1,4 @@
-# Glossary {#glossary}
+# Glossary
 
 > Thuật ngữ chuyên dụng trong project. Xem `AI/context/glossary.md`.
 

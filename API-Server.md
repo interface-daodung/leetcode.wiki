@@ -1,4 +1,4 @@
-# API Server {#api-server}
+# API Server
 
 ## Tổng quan
 
