@@ -158,4 +158,4 @@ DB:        problemDb.add/get/getAll/getByDifficulty/delete
 - Web: module ESNext + bundler, JSX `react-jsx`
 - Path alias `@leetcode/*` trong tsconfig/vite
 
-Xem thêm: [Development Guide](Development.md) · [Technical Decisions](Technical-Decisions.md) · [Glossary](Glossary.md)
+Xem thêm: [Development Guide](Development) · [Technical Decisions](Technical-Decisions) · [Glossary](Glossary)

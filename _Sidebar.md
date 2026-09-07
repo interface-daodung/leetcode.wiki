@@ -3,37 +3,37 @@
 ---
 
 ## 🏠 Trang chủ
-* [Home](Home.md)
+* [Home](Home)
 
 ---
 
 ## 🚀 Bắt đầu
-* [Cài đặt và chạy](Getting-Started.md)
-* [Kiến trúc tổng quan](Architecture.md)
+* [Cài đặt và chạy](Getting-Started)
+* [Kiến trúc tổng quan](Architecture)
 
 ---
 
 ## 📱 Ứng dụng
-* [Web Frontend](Web-Frontend.md)
-* [API Server](API-Server.md)
-* [Extension](Extension.md)
+* [Web Frontend](Web-Frontend)
+* [API Server](API-Server)
+* [Extension](Extension)
 
 ---
 
 ## 📦 Package cốt lõi
-* [Problem Engine](Problem-Engine.md)
-* [Database](Database.md)
-* [Layout](Layout.md)
-* [Shared](Shared.md)
-* [AI Hints](AI-Hints.md)
-* [JavaScript Docs](JavaScript-Docs.md)
+* [Problem Engine](Problem-Engine)
+* [Database](Database)
+* [Layout](Layout)
+* [Shared](Shared)
+* [AI Hints](AI-Hints)
+* [JavaScript Docs](JavaScript-Docs)
 
 ---
 
 ## 🛠️ Phát triển
-* [Development Guide](Development.md)
-* [Technical Decisions](Technical-Decisions.md)
-* [Glossary](Glossary.md)
+* [Development Guide](Development)
+* [Technical Decisions](Technical-Decisions)
+* [Glossary](Glossary)
 
 ---
 

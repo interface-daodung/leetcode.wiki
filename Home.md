@@ -20,26 +20,26 @@
 ## 📖 Nội dung Wiki
 
 ### Cơ bản
-- [Cài đặt và chạy](Getting-Started.md) — Yêu cầu, cài đặt, dev commands, DB commands
-- [Kiến trúc tổng quan](Architecture.md) — Monorepo structure, dependency flow, runtime flow, công nghệ, database
+- [Cài đặt và chạy](Getting-Started) — Yêu cầu, cài đặt, dev commands, DB commands
+- [Kiến trúc tổng quan](Architecture) — Monorepo structure, dependency flow, runtime flow, công nghệ, database
 
 ### Ứng dụng
-- [Web Frontend](Web-Frontend.md) — React 18 + Vite + Tailwind + FlexLayout, dockable layout, Editor, Explorer, Output
-- [API Server](API-Server.md) — Fastify 4, endpoints, validation, MVC architecture, run code flow
-- [Extension](Extension.md) — MV3 browser extension, DOM clip, widget, direct import
+- [Web Frontend](Web-Frontend) — React 18 + Vite + Tailwind + FlexLayout, dockable layout, Editor, Explorer, Output
+- [API Server](API-Server) — Fastify 4, endpoints, validation, MVC architecture, run code flow
+- [Extension](Extension) — MV3 browser extension, DOM clip, widget, direct import
 
 ### Package cốt lõi
-- [Problem Engine](Problem-Engine.md) — In-memory registry, test runner, state/tree model
-- [Database](Database.md) — SQLite + Drizzle ORM, schema, auto-migrate, CRUD
-- [Layout](Layout.md) — FlexLayout wrap, dockable IDE layout
-- [Shared](Shared.md) — Types, utilities, constants
-- [AI Hints](AI-Hints.md) — Placeholder LLM integration
-- [JavaScript Docs](JavaScript-Docs.md) — Static JS/TS reference + autocomplete
+- [Problem Engine](Problem-Engine) — In-memory registry, test runner, state/tree model
+- [Database](Database) — SQLite + Drizzle ORM, schema, auto-migrate, CRUD
+- [Layout](Layout) — FlexLayout wrap, dockable IDE layout
+- [Shared](Shared) — Types, utilities, constants
+- [AI Hints](AI-Hints) — Placeholder LLM integration
+- [JavaScript Docs](JavaScript-Docs) — Static JS/TS reference + autocomplete
 
 ### Phát triển
-- [Development Guide](Development.md) — Git workflow, conventions, testing, linting, branching
-- [Technical Decisions](Technical-Decisions.md) — Quyết định kỹ thuật quan trọng
-- [Glossary](Glossary.md) — Thuật ngữ chuyên dụng
+- [Development Guide](Development) — Git workflow, conventions, testing, linting, branching
+- [Technical Decisions](Technical-Decisions) — Quyết định kỹ thuật quan trọng
+- [Glossary](Glossary) — Thuật ngữ chuyên dụng
 
 ---
 

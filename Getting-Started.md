@@ -76,4 +76,4 @@ packages/
   layout           # FlexLayout wrap
 ```
 
-Xem [Kiến trúc](Architecture.md) để biết thêm chi tiết.
+Xem [Kiến trúc](Architecture) để biết thêm chi tiết.
