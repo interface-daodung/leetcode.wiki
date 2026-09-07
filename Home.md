@@ -1,4 +1,4 @@
-# LeetCode Lab Wiki {#home}
+# LeetCode Lab Wiki
 
 > Monorepo để học algorithms, data structures và full-stack development thông qua giải LeetCode problems.
 
